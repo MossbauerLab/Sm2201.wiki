@@ -25,6 +25,7 @@ I've implemented following integrated chips that are using in SM2201 Interface B
 ![SN74LS374 (555ИР23) testbench result](https://github.com/MossbauerLab/Sm2201/blob/feature/fpgaInterfaceBoard/ISA_Camac_Interface/docs/chips_modules_test/sn74ls374.png)
 
 **Others**
+
 SN374LS365A (155ЛП10) & SN374LS366A (155ЛН6) we also have testbench screenshots but it logic is very simple.
 
 
