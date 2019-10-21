@@ -8,7 +8,7 @@
 * isa_addr[2],Input,PIN_Y22,3.3-V LVTTL
 * isa_addr[1],Input,PIN_AB20,3.3-V LVTTL
 * isa_addr[0],Input,PIN_AA20,3.3-V LVTTL
-* isa_aen,Input,PIN_D21,2.5 V
+* isa_aen,Input,PIN_D21,3.3-V LVTTL
 * isa_ale,Input,PIN_E21,3.3-V LVTTL
 * isa_chrdy,Output,PIN_D22,3.3-V LVTTL
 * isa_clk,Input,PIN_E22,3.3-V LVTTL
